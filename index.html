@@ -8,7 +8,7 @@
 
   <meta property="og:title" content="2027년 정미년 새해 복 많이 받으세요!" />
   <meta property="og:description" content="김진희가 전하는 정미년 새해 연하장이 도착했습니다. 눌러서 열어보세요." />
-  <meta property="og:url" content="https://kjinicap2-art.github.io/DSTP/" />
+  <meta property="og:url" content="https://kjinicap2-art.github.io/JHKIM_Card1/" />
 
   <!-- 웹폰트 -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -248,7 +248,7 @@
       <h1 class="top-title">정미년 새해 복 많이 받으세요</h1>
     </header>
 
-    <!-- 16:9 고해상도 애니메이션 무대 (황금 깃털 터치 -> 폭발 & 리본 -> 세로형 붉은 연하장 & 한복 빨간 양) -->
+    <!-- 16:9 고해상도 애니메이션 무대 -->
     <section class="stage-wrapper">
       <div id="animStage" class="anim-stage" onclick="playAnimation()" role="button" tabindex="0" aria-label="화면을 누르면 황금 깃털과 새해 연하장 애니메이션이 다시 재생됩니다">
         <svg class="stage-svg" viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" shape-rendering="geometricPrecision" aria-hidden="true">
@@ -495,7 +495,7 @@
             <path d="M786,387 Q846,468 960,518" fill="none" stroke="#6f4f36" stroke-width="3.5" opacity="0.5" />
           </g>
 
-          <!-- 4) 중앙 오색 복주머니 (도입부: 깃털이 터치하면 폭발하며 사라짐) -->
+          <!-- 4) 중앙 오색 복주머니 -->
           <g id="pouchGroup" transform="translate(460, 294)">
             <!-- 왼쪽 매듭 끈 & 사각 술 -->
             <g id="tasselLeft">
@@ -630,17 +630,13 @@
 
             <!-- 왼쪽 하단에서 날갯짓하는 귀여운 파랑새 -->
             <g id="cardBird" transform="translate(178, 408)">
-              <!-- 꼬리 -->
               <path d="M-26,6 L-44,-2 L-38,14 Z" fill="#e65c78" />
-              <!-- 몸통 -->
               <ellipse cx="-2" cy="4" rx="22" ry="13" transform="rotate(-12)" fill="url(#birdBodyGrad)" />
               <ellipse cx="0" cy="9" rx="14" ry="7" transform="rotate(-10)" fill="#ffd2dc" opacity="0.85" />
-              <!-- 날갯짓 위쪽 날개 -->
               <g id="birdWing">
                 <path d="M-6,-2 C-24,-28 -4,-34 10,-12 Z" fill="#3da5d9" stroke="#1f5b85" stroke-width="1" />
                 <path d="M-4,-4 C-14,-20 -2,-24 6,-10 Z" fill="#9ee0ff" opacity="0.7" />
               </g>
-              <!-- 머리 & 부리 -->
               <circle cx="18" cy="-4" r="10.5" fill="#46b1e1" />
               <polygon points="27,-6 37,-3 27,0" fill="#ffd152" />
               <circle cx="21" cy="-6" r="2" fill="#1e1512" />
@@ -707,25 +703,22 @@
 
               <!-- 카드 중앙: 색동 한복 입은 귀여운 빨간 양 -->
               <g id="hanbokSheep" transform="translate(0, 62)">
-                <!-- 한복 치마 (풍성한 홍색 전통 주름 치마 + 금빛 끝단) -->
+                <!-- 한복 치마 -->
                 <g id="hanbokLower">
                   <path d="M-38,22 Q-56,70 -62,102 Q0,114 62,102 Q56,70 38,22 Z" fill="url(#hanbokSkirt)" stroke="#750d20" stroke-width="1.4" />
-                  <!-- 치마 주름 명암 -->
                   <g fill="none" stroke="#850e24" stroke-width="1.8" opacity="0.45">
                     <path d="M-24,26 Q-34,66 -38,105" />
                     <path d="M-8,26 Q-12,68 -14,108" />
                     <path d="M8,26 Q12,68 14,108" />
                     <path d="M24,26 Q34,66 38,105" />
                   </g>
-                  <!-- 치마 하단 금박 띠 -->
                   <path d="M-60,94 Q0,106 60,94" fill="none" stroke="#ffe180" stroke-width="2.6" opacity="0.85" />
                   <path d="M-61,100 Q0,112 61,100" fill="none" stroke="#f2b83a" stroke-width="1.4" opacity="0.7" />
-                  <!-- 앙증맞은 꽃신 발끝 2개 -->
                   <ellipse cx="-20" cy="107" rx="11" ry="5.5" fill="#fff0d4" stroke="#b57428" stroke-width="1.2" />
                   <ellipse cx="20" cy="107" rx="11" ry="5.5" fill="#fff0d4" stroke="#b57428" stroke-width="1.2" />
                 </g>
 
-                <!-- 한복 저고리 (황금빛 저고리 + 알록달록 색동 소매 + 붉은 고름 + 공수 인사 손) -->
+                <!-- 한복 저고리 -->
                 <g id="hanbokUpper">
                   <!-- 왼쪽 색동 소매 -->
                   <g transform="translate(-38, 12) rotate(18)">
@@ -749,7 +742,6 @@
 
                   <!-- 노란빛 저고리 몸판 -->
                   <path d="M-32,-8 Q0,-16 32,-8 L38,26 Q0,34 -38,26 Z" fill="url(#hanbokTop)" stroke="#a86d14" stroke-width="1.3" />
-                  <!-- 흰 동정 (V자 깃) -->
                   <path d="M-16,-10 L0,10 L16,-10" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
                   <path d="M-16,-10 L0,10 L16,-10" fill="none" stroke="#e3c9a6" stroke-width="1" stroke-linejoin="round" />
 
@@ -758,14 +750,13 @@
                   <path d="M-2,16 L-10,48 L-2,44 L2,16 Z" fill="#d62839" stroke="#850e1c" stroke-width="0.9" />
                   <path d="M3,16 L12,44 L5,47 L0,16 Z" fill="#b81d2d" stroke="#850e1c" stroke-width="0.9" />
 
-                  <!-- 가지런히 모은 귀여운 두 손 (공수 인사) -->
+                  <!-- 공수 인사 두 손 -->
                   <ellipse cx="-10" cy="24" rx="11" ry="8.5" fill="#ffe6d5" stroke="#d9a58c" stroke-width="1.3" />
                   <ellipse cx="10" cy="24" rx="11" ry="8.5" fill="#ffe6d5" stroke="#d9a58c" stroke-width="1.3" />
                 </g>
 
-                <!-- 귀여운 빨간 양 머리 (고개 살짝 갸웃 & 눈 깜빡임) -->
+                <!-- 귀여운 빨간 양 머리 -->
                 <g id="sheepHead" transform="translate(0, -44)">
-                  <!-- 양쪽 축 처진 귀여운 빨간/크림 귀 -->
                   <g id="sheepEarL" transform="translate(-40, 2)">
                     <ellipse cx="-10" cy="4" rx="16" ry="9.5" transform="rotate(-24 -10 4)" fill="url(#sheepWoolMain)" stroke="#8c1018" stroke-width="1.3" />
                     <ellipse cx="-10" cy="5" rx="9" ry="4.8" transform="rotate(-24 -10 5)" fill="#ffc9cc" />
@@ -775,16 +766,13 @@
                     <ellipse cx="10" cy="5" rx="9" ry="4.8" transform="rotate(24 10 5)" fill="#ffc9cc" />
                   </g>
 
-                  <!-- 몽글몽글 붉은 양털 후드 -->
                   <circle cx="-34" cy="-14" r="20" fill="url(#sheepWoolMain)" />
                   <circle cx="34" cy="-14" r="20" fill="url(#sheepWoolMain)" />
                   <circle cx="-36" cy="8" r="17" fill="url(#sheepWoolMain)" />
                   <circle cx="36" cy="8" r="17" fill="url(#sheepWoolMain)" />
 
-                  <!-- 동글동글 살구빛 치비 얼굴 -->
                   <ellipse cx="0" cy="6" rx="36" ry="30" fill="url(#sheepFaceGrad)" stroke="#dca78e" stroke-width="1.4" />
 
-                  <!-- 머리 위 붉은 곱슬 구름 앞머리 -->
                   <g>
                     <circle cx="-24" cy="-26" r="16" fill="url(#sheepWoolBright)" />
                     <circle cx="24" cy="-26" r="16" fill="url(#sheepWoolBright)" />
@@ -796,11 +784,9 @@
                           fill="none" stroke="#ffb8ad" stroke-width="2" stroke-linecap="round" opacity="0.82" />
                   </g>
 
-                  <!-- 양 볼 홍조 -->
                   <ellipse cx="-22" cy="14" rx="10" ry="6.2" fill="url(#cheekBlush)" />
                   <ellipse cx="22" cy="14" rx="10" ry="6.2" fill="url(#cheekBlush)" />
 
-                  <!-- 초롱초롱 귀여운 눈 (평소 뜬 눈 / 방긋 눈웃음 전환) -->
                   <g id="sheepEyesOpen">
                     <ellipse cx="-14" cy="4" rx="6.4" ry="7.4" fill="#291714" />
                     <circle cx="-16.2" cy="1.2" r="2.6" fill="#ffffff" />
@@ -815,13 +801,12 @@
                     <path d="M8,6 Q14,-2 20,6" />
                   </g>
 
-                  <!-- 작은 분홍 코 & 사랑스러운 미소 -->
                   <ellipse cx="0" cy="12" rx="3.8" ry="2.6" fill="#e56f78" />
                   <path d="M-8,18 Q-4,23 0,18 Q4,23 8,18" fill="none" stroke="#5e2a23" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
                 </g>
               </g>
 
-              <!-- 카드 표면 대각선 금빛 광택 스윕 (JS 제어) -->
+              <!-- 카드 표면 대각선 금빛 광택 스윕 -->
               <rect id="cardSheen" x="-260" y="-230" width="90" height="460" transform="rotate(18)" fill="url(#cardSheenGrad)" opacity="0" />
             </g>
 
@@ -830,7 +815,7 @@
           </g>
         </svg>
 
-        <!-- 고해상도 캔버스 (깃털 보케, 눈부신 폭발 광선, 휘날리는 비단 리본, 오색 꽃가루·꽃잎, 국화 불꽃놀이, 금빛 별빛) -->
+        <!-- 고해상도 캔버스 -->
         <canvas id="fxCanvas" class="fx-canvas"></canvas>
 
         <!-- 폭발 순간 백금 섬광 -->
@@ -900,11 +885,10 @@
 
       const SVG_NS = 'http://www.w3.org/2000/svg';
 
-      // 동영상 전개 + 황금 깃털 도입부 타임라인 (단위: ms)
-      const T_FEATHER_TOUCH = 1350; // 0 ~ 1350ms: 황금 깃털이 곡선을 그리며 복주머니에 닿음
-      const T_BURST = 1380;         // 1380ms: 눈부신 황금 폭발 + 비단 리본 + 오색 꽃가루
-      const T_CARD_START = 1640;    // 1640ms: 세로형 붉은 연하장(한복 빨간 양) 등장 시작
-      const T_CARD_SETTLE = 2380;   // 2380ms: 정면 안착 완료 -> 이후 불꽃놀이·꽃잎·파랑새 상시 축제
+      const T_FEATHER_TOUCH = 1350;
+      const T_BURST = 1380;
+      const T_CARD_START = 1640;
+      const T_CARD_SETTLE = 2380;
 
       let stageW = 960;
       let stageH = 540;
@@ -940,7 +924,6 @@
         return inv * inv * inv * p0 + 3 * inv * inv * u * p1 + 3 * inv * u * u * p2 + u * u * u * p3;
       }
 
-      // 1) 한옥 기와골 21줄 대칭 원근 생성
       function buildRoofTiles() {
         if (roofTiles.childNodes.length > 0) return;
         const count = 21;
@@ -979,7 +962,6 @@
         }
       }
 
-      // 2) 고해상도 황금 깃털 결 108가닥 생성
       function buildFeatherBarbs() {
         if (featherBarbs.childNodes.length > 0) return;
 
@@ -1055,7 +1037,6 @@
         }
       }
 
-      // 3) HiDPI 캔버스 리사이즈 (최대 3배 고화질)
       function resizeCanvas() {
         const rect = stage.getBoundingClientRect();
         if (rect.width === 0 || rect.height === 0) return false;
@@ -1083,7 +1064,6 @@
         }
       }
 
-      // 4) 황금 깃털 보케 빛알갱이
       function spawnFeatherBokeh(svgX, svgY, burst) {
         if (featherSparks.length > 90) return;
         const sx = stageW * (svgX / 960);
@@ -1107,13 +1087,11 @@
         }
       }
 
-      // 5) 눈부신 황금 폭발 + 4색 휘날리는 비단 리본 + 오색 꽃가루
       function triggerMainExplosion() {
         const cx = stageW * 0.485;
         const cy = stageH * 0.52;
         const scale = stageW / 540;
 
-        // 방사형 백금 폭발 광선 (44줄)
         const rays = [];
         for (let i = 0; i < 44; i++) {
           const ang = (i / 44) * Math.PI * 2 + (Math.random() - 0.5) * 0.08;
@@ -1126,7 +1104,6 @@
         }
         starburst = { x: cx, y: cy, age: 0, maxAge: 52, rays: rays };
 
-        // 휘날리는 비단 리본 4줄
         silkRibbons = [
           { x: cx, y: cy, angle: Math.PI * 0.96, len: 0, maxLen: 215 * scale, width: 9.5 * scale, amp: 15 * scale, freq: 0.042, phase: 0.2, color: '#2d936c', edge: '#8ce0ba', alpha: 1 },
           { x: cx, y: cy, angle: -0.06, len: 0, maxLen: 235 * scale, width: 10 * scale, amp: 16 * scale, freq: 0.038, phase: 1.4, color: '#d62839', edge: '#ff8a95', alpha: 1 },
@@ -1134,7 +1111,6 @@
           { x: cx, y: cy, angle: 0.14, len: 0, maxLen: 195 * scale, width: 8 * scale, amp: 14 * scale, freq: 0.045, phase: 0.9, color: '#e63973', edge: '#ff9ec2', alpha: 1 }
         ];
 
-        // 오색 꽃가루 + 분홍 꽃잎 + 금빛 스파크 120개
         const colors = [
           '#ff4d6d', '#ffd166', '#3a86ff', '#38b000',
           '#f72585', '#ff9f1c', '#fff3b0', '#ff9ebb', '#4cc9f0'
@@ -1165,7 +1141,6 @@
         }
       }
 
-      // 6) 금빛 국화 불꽃놀이 생성
       function spawnChrysanthemumFirework(normX, normY, sizeMult) {
         const cx = stageW * normX;
         const cy = stageH * normY;
@@ -1190,7 +1165,6 @@
         });
       }
 
-      // 7) 카드 등장 후 지속적으로 흩날리는 분홍 꽃잎 & 황금 빛알갱이
       function initAmbientPetals() {
         ambientPetals = [];
         const colors = ['#ff9ebb', '#ffd166', '#ff7096', '#fff2b2', '#ffb3c6', '#ffe07d'];
@@ -1237,11 +1211,9 @@
         ctx.fill();
       }
 
-      // 8) SVG 타임라인 갱신
       function updateScene(now) {
         const bgSec = now * 0.001;
 
-        // 상시 일출 햇살 & 운해 흐름
         sunRays.setAttribute('opacity', (0.78 + Math.sin(bgSec * 0.85) * 0.14).toFixed(2));
         cloudBack.setAttribute('transform', 'translate(' + (Math.sin(bgSec * 0.25) * 14).toFixed(1) + ', 0)');
         cloudMid.setAttribute('transform', 'translate(' + (Math.cos(bgSec * 0.35) * 20).toFixed(1) + ', 0)');
@@ -1249,7 +1221,6 @@
         if (animStart === null) animStart = now;
         const elapsed = Math.max(0, now - animStart);
 
-        // --- A. 황금 깃털 곡선 비행 -> 복주머니 터치 후 금빛 가루로 소멸 ---
         if (elapsed < T_FEATHER_TOUCH) {
           const u = easeInOutSine(elapsed / T_FEATHER_TOUCH);
           const fx = cubicBezier(880, 785, 620, 495, u);
@@ -1271,7 +1242,6 @@
           featherGroup.setAttribute('opacity', '0');
         }
 
-        // --- B. 복주머니: 부유 -> 터치 직전 압축 -> 폭발과 함께 소멸 ---
         if (elapsed < 1180) {
           const pY = 294 + Math.sin(elapsed * 0.004) * -5;
           const sway = Math.sin(elapsed * 0.0046) * 4;
@@ -1297,7 +1267,6 @@
           pouchGroup.setAttribute('opacity', '0');
         }
 
-        // --- C. 폭발 & 국화 불꽃놀이 트리거 ---
         if (elapsed >= T_BURST && !burstDone) {
           burstDone = true;
           stage.classList.add('shake');
@@ -1323,7 +1292,6 @@
           initAmbientPetals();
         }
 
-        // 안착 이후 약 2.4초마다 좌/우 하늘에 은은한 국화 불꽃놀이 지속
         if (fw3Done && now - lastFireworkTime > 2400) {
           lastFireworkTime = now;
           const spots = [
@@ -1336,14 +1304,13 @@
           spawnChrysanthemumFirework(pick[0], pick[1], pick[2]);
         }
 
-        // --- D. 세로형 붉은 연하장(한복 빨간 양) 등장 및 상시 생동감 모션 ---
         if (elapsed < T_CARD_START) {
           cardWrap.setAttribute('opacity', '0');
           cardDecoGroup.setAttribute('opacity', '0');
           cardWrap.setAttribute('transform', 'translate(480, 270) scale(0.15) rotate(-14)');
         } else {
           const cElapsed = elapsed - T_CARD_START;
-          const settleDur = T_CARD_SETTLE - T_CARD_START; // 740ms
+          const settleDur = T_CARD_SETTLE - T_CARD_START;
 
           let cScale = 1;
           let cRot = 0;
@@ -1374,7 +1341,6 @@
             'translate(480, ' + cY.toFixed(1) + ') rotate(' + cRot.toFixed(2) + ') scale(' + cScale.toFixed(3) + ')'
           );
 
-          // 카드 주변 분홍 매화 & 파랑새 모션
           const dSec = cElapsed * 0.001;
           cardDecoGroup.setAttribute('opacity', decoOp.toFixed(3));
           cardBlossomL.setAttribute(
@@ -1387,7 +1353,6 @@
           );
           birdWing.setAttribute('transform', 'scale(1, ' + (0.45 + 0.55 * Math.sin(dSec * 12)).toFixed(2) + ')');
 
-          // 카드 표면 금빛 광택 주기적 스윕 (4.2초마다)
           const sheenCycle = (cElapsed % 4200);
           if (cElapsed > 650 && sheenCycle < 950) {
             const sp = sheenCycle / 950;
@@ -1397,7 +1362,6 @@
             cardSheen.setAttribute('opacity', '0');
           }
 
-          // 한복 빨간 양 미세 모션 (고개 갸웃, 귀 살랑, 방긋 눈웃음)
           sheepHead.setAttribute('transform', 'translate(0, -44) rotate(' + (Math.sin(dSec * 2.1) * 3.2).toFixed(2) + ')');
           const earWig = Math.sin(dSec * 4.4) * 5.5;
           sheepEarL.setAttribute('transform', 'translate(-40, 2) rotate(' + (-earWig).toFixed(1) + ')');
@@ -1410,7 +1374,6 @@
         }
       }
 
-      // 9) 메인 60fps 고해상도 캔버스 렌더링 루프
       function renderLoop(now) {
         if (!lastNow) lastNow = now;
         const dt = Math.min(Math.max((now - lastNow) / 16.67, 0.2), 3);
@@ -1418,7 +1381,6 @@
 
         ctx.clearRect(0, 0, stageW, stageH);
 
-        // A. 아침 공기 금빛 먼지
         for (const m of dustMotes) {
           m.x += m.vx * dt;
           m.y += m.vy * dt;
@@ -1435,7 +1397,6 @@
           ctx.restore();
         }
 
-        // B. 황금 깃털 보케 빛알갱이
         const nextFSparks = [];
         for (const s of featherSparks) {
           s.x += s.vx * dt;
@@ -1459,7 +1420,6 @@
         }
         featherSparks = nextFSparks;
 
-        // C. 눈부신 방사형 백금 폭발 광선
         if (starburst) {
           starburst.age += dt;
           const p = clamp01(starburst.age / starburst.maxAge);
@@ -1467,7 +1427,6 @@
             const grow = easeOutCubic(clamp01(p / 0.34));
             const fade = p < 0.28 ? 1 : 1 - easeOutQuad((p - 0.28) / 0.72);
 
-            // 중심 눈부신 백금 코어 글로우
             const coreR = stageW * 0.24 * grow;
             const grd = ctx.createRadialGradient(starburst.x, starburst.y, 0, starburst.x, starburst.y, Math.max(1, coreR));
             grd.addColorStop(0, 'rgba(255,255,248,' + (0.95 * fade).toFixed(3) + ')');
@@ -1478,7 +1437,6 @@
             ctx.arc(starburst.x, starburst.y, coreR, 0, Math.PI * 2);
             ctx.fill();
 
-            // 44줄 뾰족한 황금·백금 광선
             for (const r of starburst.rays) {
               const curLen = r.maxLen * grow;
               ctx.save();
@@ -1500,7 +1458,6 @@
           }
         }
 
-        // D. 휘날리는 4색 비단 리본
         const nextRibbons = [];
         for (const rb of silkRibbons) {
           rb.len = Math.min(rb.maxLen, rb.len + 13 * (stageW / 540) * dt);
@@ -1537,7 +1494,6 @@
         }
         silkRibbons = nextRibbons;
 
-        // E. 금빛 국화 불꽃놀이
         const nextFw = [];
         for (const fw of fireworks) {
           fw.age += dt;
@@ -1560,7 +1516,6 @@
               ctx.lineTo(fw.x + Math.cos(st.angle) * outer, fw.y + Math.sin(st.angle) * outer);
               ctx.stroke();
 
-              // 꽃잎 끝 작은 반짝임 점
               ctx.fillStyle = '#fffef0';
               ctx.beginPath();
               ctx.arc(fw.x + Math.cos(st.angle) * outer, fw.y + Math.sin(st.angle) * outer, st.w * 0.9, 0, Math.PI * 2);
@@ -1571,7 +1526,6 @@
         }
         fireworks = nextFw;
 
-        // F. 폭발 오색 꽃가루, 분홍 꽃잎, 금빛 스파크
         const nextConfetti = [];
         for (const p of confettiList) {
           p.x += p.vx * dt;
@@ -1603,7 +1557,6 @@
         }
         confettiList = nextConfetti;
 
-        // G. 카드 등장 후 지속적으로 흩날리는 분홍 꽃잎 & 금빛 보케
         if (ambientReady) {
           for (const c of ambientPetals) {
             c.y += c.vy * dt;
@@ -1628,13 +1581,11 @@
           }
         }
 
-        // H. SVG 장면 갱신
         updateScene(now);
 
         mainRafId = requestAnimationFrame(renderLoop);
       }
 
-      // 10) 재생 / 다시 보기
       function playAnimation() {
         buildRoofTiles();
         buildFeatherBarbs();
@@ -1714,10 +1665,10 @@
     })();
   </script>
 
-  <!-- 카카오톡 공유 스크립트 -->
+  <!-- 카카오톡 공유 스크립트 (개인용 /JHKIM_Card1/ 주소 반영 완료) -->
   <script>
     const KAKAO_JS_KEY = '53471f5b28582babfbc4dac49ec60755';
-    const CARD_URL = 'https://kjinicap2-art.github.io/DSTP/';
+    const CARD_URL = 'https://kjinicap2-art.github.io/JHKIM_Card1/';
 
     function ensureKakao() {
       if (!window.Kakao) {
